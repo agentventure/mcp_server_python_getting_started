@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides weather information and alerts using the National Weather Service (NWS) API. This server offers tools for retrieving weather forecasts and active weather alerts for locations in the United States.
 
+<a href="https://glama.ai/mcp/servers/@agentventure/mcp_server_python_getting_started">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@agentventure/mcp_server_python_getting_started/badge" alt="Weather Server MCP server" />
+</a>
+
 ## About This Project
 
 This project is based on the [Model Context Protocol (MCP) Getting Started Tutorial](https://modelcontextprotocol.io/quickstart/server) for server developers. The tutorial provides a comprehensive guide for building MCP servers and integrating them with clients like Claude for Desktop.
